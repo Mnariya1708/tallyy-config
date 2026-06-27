@@ -1,0 +1,6 @@
+{
+  "ws":   "wss://129-154-224-251.nip.io",
+  "http": "https://129-154-224-251.nip.io",
+  "updated": "2026-06-27",
+  "note": "Canonical Tallyy Addon server location. Agents fetch this every 10 min and auto-reconfigure if values change. To migrate servers in future, edit this file and push to GitHub — every staff PC picks up the new URL within ~10 minutes with zero manual reinstall."
+}
